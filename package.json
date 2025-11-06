@@ -1,0 +1,8 @@
+{
+    "url": "https://github.com/damtem25/CLIanalyzer2",
+    "name": "myPackage",
+    "mode": "test",
+    "img": "cli.jpg",
+    "mode_output": "ASCII",
+    "max_depth": "5"
+}
